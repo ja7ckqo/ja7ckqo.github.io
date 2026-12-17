@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>失控做到合不上腿_卧推训练课程_力量训练进阶</title>
+<meta name="description" content="失控做到合不上腿是一套卧推训练课程，聚焦米洛式递增组训练法，帮助力量训练者建立控制与容量，学习卧推技术细节与训练进阶。">
+<meta name="keywords" content="失控做到合不上腿,米洛式递增组训练法,卧推训练课程,力量训练进阶">
+<meta property="og:title" content="失控做到合不上腿｜卧推训练课程">
+<meta property="og:description" content="失控做到合不上腿是一套卧推训练课程，聚焦米洛式递增组训练法，帮助力量训练者建立控制与容量。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --c-primary:#1f4e79;
+  --c-primary-2:#2f6fa8;
+  --c-accent:#e2622a;
+  --c-accent-2:#f08a4b;
+  --c-ink:#16212b;
+  --c-ink-2:#3d4b57;
+  --c-muted:#6b7a88;
+  --c-bg:#f4f7fa;
+  --c-card:#ffffff;
+  --c-line:#dbe4ec;
+  --c-ok:#2f8f6b;
+  --c-warn:#c8871a;
+  --r-lg:18px;
+  --r-md:12px;
+  --r-sm:8px;
+  --shadow-s:0 1px 2px rgba(22,33,43,.06),0 4px 14px rgba(22,33,43,.06);
+  --shadow-m:0 6px 24px rgba(22,33,43,.10);
+  --maxw:1180px;
+  --sp:clamp(1.5rem,4vw,3.5rem);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.55vw + .85rem,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--c-primary-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:800;letter-spacing:.01em}
+h2{font-size:clamp(1.35rem,2.2vw,2rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.3rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:3px;border-radius:4px}
+::selection{background:var(--c-accent);color:#fff}
+
+/* 顶部条 */
+.topbar{
+  background:linear-gradient(90deg,var(--c-primary),var(--c-primary-2));
+  color:#eaf2f9;
+  font-size:.82rem;
+  padding:.5rem var(--sp);
+  display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;
+  text-align:center;
+}
+.topbar span{opacity:.92}
+.topbar b{color:#ffd9bf}
+
+/* 导航 */
+.nav{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--c-line);
+}
+.nav-inner{
+  max-width:var(--maxw);margin:0 auto;padding:.7rem var(--sp);
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-weight:900;font-size:1.05rem;color:var(--c-primary);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.02em;
+}
+.logo-mark{
+  width:32px;height:32px;border-radius:9px;flex:none;
+  background:linear-gradient(135deg,var(--c-primary),var(--c-accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--c-line);
+  border-radius:10px;padding:.45rem .7rem;cursor:pointer;color:var(--c-ink);
+  font-size:.9rem;
+}
+.nav-toggle:hover{border-color:var(--c-primary-2);color:var(--c-primary)}
+.nav-links{display:flex;gap:.25rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.4rem .7rem;border-radius:8px;color:var(--c-ink-2);
+  font-size:.92rem;font-weight:600;
+}
+.nav-links a:hover,.nav-links a:focus-visible{
+  background:#eaf2f9;color:var(--c-primary);text-decoration:none;
+}
+.nav-links a.active{background:var(--c-primary);color:#fff}
+.nav-cta{
+  margin-left:auto;
+  background:var(--c-accent);color:#fff !important;border-radius:10px;
+  padding:.5rem 1rem;font-weight:700;font-size:.9rem;
+}
+.nav-cta:hover{background:#c94f1c;text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 85% -10%,#dbe9f6 0%,transparent 60%),
+    radial-gradient(700px 420px at 5% 110%,#fdeee4 0%,transparent 60%),
+    #ffffff;
+  border-bottom:1px solid var(--c-line);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:clamp(2rem,5vw,4.5rem) var(--sp);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;
+}
+.hero h1{font-size:clamp(1.8rem,4.2vw,3rem);color:var(--c-ink)}
+.hero h1 em{color:var(--c-accent);font-style:normal}
+.hero-lead{font-size:clamp(1rem,1.3vw,1.12rem);color:var(--c-ink-2);max-width:38em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none}
+.hero-tags li{
+  background:#fff;border:1px solid var(--c-line);border-radius:999px;
+  padding:.3rem .85rem;font-size:.82rem;color:var(--c-ink-2);font-weight:600;
+  box-shadow:var(--shadow-s);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:0;cursor:pointer;
+  font:inherit;font-weight:700;border-radius:12px;padding:.72rem 1.4rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  text-decoration:none;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--c-primary);color:#fff;box-shadow:0 6px 18px rgba(31,78,121,.28)}
+.btn-primary:hover{background:#173f63;box-shadow:0 8px 22px rgba(31,78,121,.34);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--c-primary);border:1px solid var(--c-line);box-shadow:var(--shadow-s)}
+.btn-ghost:hover{border-color:var(--c-primary-2);text-decoration:none}
+.hero-figure{
+  border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-m);
+  border:1px solid var(--c-line);background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  padding:.6rem .9rem;font-size:.8rem;color:var(--c-muted);background:#fff;
+}
+
+/* 搜索条 */
+.searchwrap{
+  max-width:var(--maxw);margin:0 auto;padding:0 var(--sp) 2.4rem;
+}
+.searchbox{
+  display:flex;gap:.6rem;flex-wrap:wrap;background:#fff;border:1px solid var(--c-line);
+  border-radius:14px;padding:.7rem;box-shadow:var(--shadow-s);
+}
+.searchbox input[type=search]{
+  flex:1 1 240px;min-width:0;border:0;font:inherit;padding:.45rem .6rem;
+  background:transparent;color:var(--c-ink);
+}
+.searchbox input[type=search]:focus{outline:none}
+.searchbox button{
+  border:0;background:var(--c-primary);color:#fff;font:inherit;font-weight:700;
+  padding:.55rem 1.1rem;border-radius:10px;cursor:pointer;
+}
+.searchbox button:hover{background:#173f63}
+.search-hint{font-size:.82rem;color:var(--c-muted);margin-top:.55rem}
+.search-hint b{color:var(--c-primary)}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--sp)}
+.sec-head{max-width:52em;margin-bottom:1.8rem}
+.sec-kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--c-accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+.sec-head p{color:var(--c-ink-2);margin-bottom:0}
+
+/* 介绍网格 */
+.intro-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2vw,1.6rem)}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--r-md);
+  padding:clamp(1.1rem,2vw,1.6rem);box-shadow:var(--shadow-s);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-m);border-color:#c7d8e8}
+.card h3{color:var(--c-primary)}
+.card p:last-child{margin-bottom:0}
+
+/* 标签筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;padding:0;list-style:none}
+.filters button{
+  border:1px solid var(--c-line);background:#fff;border-radius:999px;
+  padding:.4rem .95rem;font:inherit;font-size:.86rem;font-weight:600;
+  color:var(--c-ink-2);cursor:pointer;transition:.18s;
+}
+.filters button:hover{border-color:var(--c-primary-2);color:var(--c-primary)}
+.filters button[aria-pressed="true"]{background:var(--c-primary);color:#fff;border-color:var(--c-primary)}
+
+/* 课程卡片网格 */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,1.5rem)}
+.course{
+  display:flex;flex-direction:column;background:var(--c-card);border:1px solid var(--c-line);
+  border-radius:var(--r-md);overflow:hidden;box-shadow:var(--shadow-s);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.course:hover{transform:translateY(-5px);box-shadow:var(--shadow-m)}
+.course figure{margin:0}
+.course img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.course-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.course-tag{
+  align-self:flex-start;font-size:.74rem;font-weight:800;letter-spacing:.06em;
+  background:#eaf2f9;color:var(--c-primary);border-radius:6px;padding:.15rem .55rem;margin-bottom:.6rem;
+}
+.course h3{font-size:1.05rem;margin-bottom:.4rem}
+.course p{color:var(--c-ink-2);font-size:.92rem;margin-bottom:.9rem}
+.course-meta{font-size:.8rem;color:var(--c-muted);margin-bottom:.9rem}
+.course-actions{display:flex;gap:.5rem;margin-top:auto}
+.mini{
+  border:1px solid var(--c-line);background:#fff;border-radius:9px;
+  padding:.4rem .7rem;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+  color:var(--c-ink-2);transition:.18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini:hover{border-color:var(--c-primary-2);color:var(--c-primary)}
+.mini.liked{background:#fdeee4;border-color:var(--c-accent);color:var(--c-accent)}
+.mini.saved{background:#e7f4ee;border-color:var(--c-ok);color:var(--c-ok)}
+.empty{grid-column:1/-1;text-align:center;color:var(--c-muted);padding:2rem 1rem}
+
+/* 训练法模块 */
+.method{
+  background:linear-gradient(180deg,#ffffff,#eef4fa);
+  border-top:1px solid var(--c-line);border-bottom:1px solid var(--c-line);
+}
+.method-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,3rem);align-items:start}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.steps li{
+  background:#fff;border:1px solid var(--c-line);border-left:5px solid var(--c-accent);
+  border-radius:var(--r-sm);padding:1rem 1.1rem;box-shadow:var(--shadow-s);
+}
+.steps li strong{display:block;color:var(--c-primary);margin-bottom:.2rem}
+.method-figure{border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-m);border:1px solid var(--c-line)}
+.method-figure img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.method-figure figcaption{padding:.6rem .9rem;font-size:.8rem;color:var(--c-muted);background:#fff}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem;
+}
+.stat{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--r-md);
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow-s);
+}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--c-primary);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--c-muted)}
+
+/* 资讯列表 */
+.news{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--r-md);
+  padding:1.1rem 1.3rem;box-shadow:var(--shadow-s);
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+.news-item:hover{border-color:#c7d8e8;box-shadow:var(--shadow-m)}
+.news-date{
+  background:#eaf2f9;color:var(--c-primary);border-radius:10px;
+  padding:.45rem .6rem;text-align:center;font-weight:800;font-size:.78rem;line-height:1.3;min-width:62px;
+}
+.news-item h3{font-size:1.02rem;margin-bottom:.35rem}
+.news-item p{margin-bottom:0;color:var(--c-ink-2);font-size:.93rem}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq details{
+  background:#fff;border:1px solid var(--c-line);border-radius:var(--r-md);
+  padding:.2rem 1.1rem;box-shadow:var(--shadow-s);
+}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--c-ink);
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.2rem;color:var(--c-accent);font-weight:800;flex:none;
+}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--c-ink-2);font-size:.93rem;margin:0 0 1rem}
+
+/* 行动区 */
+.cta{
+  background:linear-gradient(120deg,var(--c-primary),#2b6299 60%,#3a7bb8);
+  color:#eaf2f9;
+}
+.cta .wrap{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#d7e6f3}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 200px;min-width:0;border:0;border-radius:11px;padding:.75rem .9rem;font:inherit;
+}
+.cta-form button{
+  border:0;border-radius:11px;padding:.75rem 1.3rem;font:inherit;font-weight:800;
+  background:var(--c-accent);color:#fff;cursor:pointer;
+}
+.cta-form button:hover{background:#c94f1c}
+.form-msg{font-size:.85rem;margin-top:.6rem;color:#ffd9bf;min-height:1.2em}
+
+/* 页脚 */
+footer{background:#12202c;color:#b9c9d6;padding:3rem 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.foot-grid h4{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.foot-grid a{color:#b9c9d6}
+.foot-grid a:hover{color:#fff}
+.foot-logo{font-weight:900;color:#fff;font-size:1.05rem;margin-bottom:.6rem}
+.foot-bottom{
+  border-top:1px solid #24384a;margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8fa3b3;font-size:.82rem;
+}
+
+/* 回到顶部 */
+.totop{
+  position:fixed;right:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--c-primary);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 8px 20px rgba(31,78,121,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;
+  z-index:60;
+}
+.totop.show{opacity:1;visibility:visible;transform:translateY(0)}
+.totop:hover{background:#173f63}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:5rem;transform:translate(-50%,14px);
+  background:#12202c;color:#fff;padding:.7rem 1.1rem;border-radius:11px;
+  font-size:.88rem;box-shadow:var(--shadow-m);opacity:0;visibility:hidden;
+  transition:.25s;z-index:80;max-width:90vw;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .method-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+  .cta .wrap{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;gap:.15rem;
+    border-top:1px solid var(--c-line);padding-top:.6rem;margin-top:.4rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-cta{margin-left:0;width:100%;text-align:center;margin-top:.4rem}
+  .intro-grid{grid-template-columns:1fr}
+  .grid-cards{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-date{width:fit-content}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"SportsOrganization",
+  "name":"失控做到合不上腿",
+  "description":"失控做到合不上腿是一套卧推训练课程，聚焦米洛式递增组训练法，帮助力量训练者建立控制与容量，学习卧推技术细节与训练进阶。",
+  "sport":"力量训练",
+  "areaServed":"中国",
+  "sameAs":["https://example.com/wotui-kecheng"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"失控做到合不上腿",
+  "url":"https://example.com/wotui-kecheng",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/wotui-kecheng?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <span>2026 年 12 月更新 · <b>失控做到合不上腿</b> 卧推训练课程体系</span>
+  <span>训练提示：容量递增需有节奏，控制永远排在重量前面</span>
+</div>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">控</span>
+      <span>失控做到合不上腿</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">课程理念</a></li>
+      <li><a href="#courses">课程模块</a></li>
+      <li><a href="#method">递增组训练法</a></li>
+      <li><a href="#news">训练观察</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#join">训练入口</a></li>
+      <li><a class="nav-cta" href="#join">领取试听</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="hero-inner">
+    <div>
+      <h1 id="heroTitle">失控做到合不上腿：把卧推的<em>控制与容量</em>练成一套可复制的体系</h1>
+      <p class="hero-lead">很多训练者在卧推上卡住，并不是力量不够，而是节奏乱了、容量失衡了。失控做到合不上腿围绕米洛式递增组训练法，把一组一组的加重量、降重量、再冲刺，拆成可以执行的动作细节与训练计划，让每一次蹬地、每一次收腹、每一次推起都有明确的意图。</p>
+      <ul class="hero-tags">
+        <li>米洛式递增组训练法</li>
+        <li>卧推训练课程</li>
+        <li>力量训练进阶</li>
+        <li>胸肩三头协同</li>
+        <li>容量与恢复管理</li>
+      </ul>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#courses">浏览课程模块</a>
+        <a class="btn btn-ghost" href="#method">了解递增组训练法</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=70" alt="训练者在卧推凳上进行杠铃卧推，展示失控做到合不上腿课程中的控制与发力节奏" width="1200" height="900" loading="eager">
+      <figcaption>失控做到合不上腿 · 卧推训练课程现场：控制肩胛、稳住呼吸，再谈重量。</figcaption>
+    </figure>
+  </div>
+  <div class="searchwrap">
+    <div class="searchbox">
+      <input type="search" id="courseSearch" placeholder="搜索课程模块，例如：递增组、肩胛、三头" aria-label="搜索课程模块">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+    <p class="search-hint" id="searchHint">输入关键词可实时筛选下方课程模块，支持“递增组”“肩胛”“三头”“恢复”等词。</p>
+  </div>
+</section>
+
+<section id="about" aria-labelledby="aboutTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">课程理念</span>
+      <h2 id="aboutTitle">为什么“失控做到合不上腿”被当成一套训练方法</h2>
+      <p>在力量训练语境里，这个说法指向的是卧推接近极限时的身体状态：腿部发力猛烈、核心紧绷、推起后肌肉酸胀到难以合拢双腿。失控做到合不上腿并不鼓励盲目硬顶，而是把这种极限状态当作一个可测量的训练区间，用米洛式递增组训练法去靠近、去拆解、去重复。</p>
+    </div>
+    <div class="intro-grid">
+      <article class="card">
+        <h3>先建立控制，再追求容量</h3>
+        <p>卧推的稳定性来自肩胛后缩下沉、脚掌踏实地面、核心形成张力。课程第一层训练并不急着加片，而是让训练者在轻重量下把节奏固定下来：下放三秒、底部停顿一秒、推起两秒。失控做到合不上腿强调，控制是容量的前提，节奏稳定之后，递增组训练法才有意义。</p>
+      </article>
+      <article class="card">
+        <h3>把极限状态拆成可训练区间</h3>
+        <p>所谓“合不上腿”，本质是大重量卧推时下肢与核心的参与程度极高。课程把它拆成三个观察点：腿驱是否持续、髋部是否离凳、呼吸是否在底部紊乱。训练者通过这些可看到的信号判断自己是否进入有效区间，而不是靠感觉猜测。</p>
+      </article>
+      <article class="card">
+        <h3>米洛式递增组训练法的节奏</h3>
+        <p>阶梯式加重量、组间短休息、重量回落再冲刺，这套方法对卧推这类复合动作尤其友好。它让训练者在一节训练课里多次接近极限，同时通过回落组把疲劳控制在可恢复范围。失控做到合不上腿的课程模块，正是围绕这一节奏设计。</p>
+      </article>
+      <article class="card">
+        <h3>恢复与进阶同等重要</h3>
+        <p>容量上去了，恢复跟不上，卧推训练课程的效果会打折。课程把睡眠、蛋白质摄入、上肢拉伸和肩袖养护写进每周计划，让力量训练进阶有据可依。失控做到合不上腿相信，进步来自可控的重复，而不是一次性的爆发。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="courses" aria-labelledby="coursesTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">课程模块</span>
+      <h2 id="coursesTitle">按训练阶段拆分的卧推训练课程</h2>
+      <p>六个模块覆盖从基础控制到极限冲刺的完整路径，可以单项练习，也可以按顺序组合成十二周计划。每个模块都包含动作讲解、组数安排与常见错误提示。</p>
+    </div>
+
+    <ul class="filters" id="filters" aria-label="课程标签筛选">
+      <li><button type="button" data-filter="all" aria-pressed="true">全部</button></li>
+      <li><button type="button" data-filter="基础" aria-pressed="false">基础控制</button></li>
+      <li><button type="button" data-filter="递增组" aria-pressed="false">递增组</button></li>
+      <li><button type="button" data-filter="技术" aria-pressed="false">技术细节</button></li>
+      <li><button type="button" data-filter="恢复" aria-pressed="false">恢复养护</button></li>
+    </ul>
+
+    <div class="grid-cards" id="courseGrid">
+      <article class="course" data-tags="基础 技术" data-keywords="肩胛 控制 起杠 卧推">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=70" alt="训练者在卧推凳上准备起杠，演示肩胛后缩下沉的基础控制动作" width="800" height="500" loading="lazy">
+        </figure>
+        <div class="course-body">
+          <span class="course-tag">基础控制</span>
+          <h3>肩胛与起杠控制</h3>
+          <p>从躺姿开始重建肩胛位置，学习如何在起杠前后保持胸廓稳定，让卧推训练课程的起点干净利落。</p>
+          <p class="course-meta">4 节 · 约 40 分钟</p>
+          <div class="course-actions">
+            <button class="mini like" type="button">♥ 赞 <span class="num">128</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="course" data-tags="递增组" data-keywords="递增组 阶梯 容量 卧推">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=800&q=70" alt="杠铃片依次排列，展示米洛式递增组训练法的重量阶梯安排" width="800" height="500" loading="lazy">
+        </figure>
+        <div class="course-body">
+          <span class="course-tag">递增组</span>
+          <h3>米洛式递增组入门</h3>
+          <p>阶梯加重量、短间歇、回落再冲刺，用四组结构理解递增组训练法的基本逻辑与安全边界。</p>
+          <p class="course-meta">5 节 · 约 55 分钟</p>
+          <div class="course-actions">
+            <button class="mini like" type="button">♥ 赞 <span class="num">241</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="course" data-tags="技术" data-keywords="腿驱 髋部 脚掌 卧推">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?auto=format&fit=crop&w=800&q=70" alt="训练者脚掌踩实地面进行卧推腿驱练习，对应失控做到合不上腿的发力要点" width="800" height="500" loading="lazy">
+        </figure>
+        <div class="course-body">
+          <span class="course-tag">技术细节</span>
+          <h3>腿驱与髋部稳定</h3>
+          <p>解释脚掌、髋部与胸廓之间的传导关系，帮助训练者在大重量时保持下肢发力却不让臀部离凳。</p>
+          <p class="course-meta">4 节 · 约 45 分钟</p>
+          <div class="course-actions">
+            <button class="mini like" type="button">♥ 赞 <span class="num">176</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="course" data-tags="基础 技术" data-keywords="三头 握距 路径 卧推">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1521805103424-d8f8430e8933?auto=format&fit=crop&w=800&q=70" alt="健身者在上斜卧推凳上训练，演示握距与杠铃路径的技术细节" width="800" height="500" loading="lazy">
+        </figure>
+        <div class="course-body">
+          <span class="course-tag">技术细节</span>
+          <h3>握距与杠铃路径</h3>
+          <p>比较窄握、常规握与宽握的差异，找出最适合自己胸肩三头比例的下放落点与推起轨迹。</p>
+          <p class="course-meta">4 节 · 约 42 分钟</p>
+          <div class="course-actions">
+            <button class="mini like" type="button">♥ 赞 <span class="num">152</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="course" data-tags="递增组 技术" data-keywords="极限 封顶 容量 卧推">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="训练者在保护下完成高容量卧推组，展示失控做到合不上腿的极限区间训练" width="800" height="500" loading="lazy">
+        </figure>
+        <div class="course-body">
+          <span class="course-tag">递增组</span>
+          <h3>极限区间与容量封顶</h3>
+          <p>如何判断当天可以冲刺到哪一层，如何在“合不上腿”之前留出安全余量，让力量训练进阶更可持续。</p>
+          <p class="course-meta">5 节 · 约 60 分钟</p>
+          <div class="course-actions">
+            <button class="mini like" type="button">♥ 赞 <span class="num">318</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="course" data-tags="恢复" data-keywords="恢复 肩袖 拉伸 睡眠">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="训练后进行肩部与胸部拉伸，体现卧推训练课程中的恢复养护环节" width="800" height="500" loading="lazy">
+        </figure>
+        <div class="course-body">
+          <span class="course-tag">恢复养护</span>
+          <h3>肩袖养护与恢复节奏</h3>
+          <p>把拉伸、肩袖小肌群训练与睡眠安排写进周计划，让高容量卧推之后的恢复有章可循。</p>
+          <p class="course-meta">3 节 · 约 30 分钟</p>
+          <div class="course-actions">
+            <button class="mini like" type="button">♥ 赞 <span class="num">97</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的课程模块，换个关键词试试，例如“递增组”或“肩胛”。</p>
+    </div>
+  </div>
+</section>
+
+<section id="method" class="method" aria-labelledby="methodTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">递增组训练法</span>
+      <h2 id="methodTitle">一节卧推训练课怎样跑完米洛式递增组</h2>
+      <p>下面这套流程是失败案例最多的地方：有人第一组就冲太猛，有人回落组降得太少。失控做到合不上腿把流程切成五步，每一步都有清晰的判断标准。</p>
+    </div>
+    <div class="method-grid">
+      <div>
+        <ol class="steps">
+          <li><strong>第一步：热身与起杠校准</strong>用空杆和 40% 重量各做两组，确认肩胛位置与脚掌落点。此时不做任何冲刺，目标是让身体记住稳定的起始姿态。</li>
+          <li><strong>第二步：阶梯加重量</strong>按 10% 到 15% 的幅度逐层加片，每层做 2 到 3 次，组间休息 90 秒。重量上升的同时，节奏必须保持不变，否则立即停止加层。</li>
+          <li><strong>第三步：进入极限区间</strong>当推起速度明显变慢但动作仍干净时，进入有效极限区间。这时腿驱与核心张力达到高点，也是“合不上腿”感受最明显的一段。</li>
+          <li><strong>第四步：回落与再冲刺</strong>把重量降回两到三层，做一组 5 到 6 次的回落组，让疲劳部分消退，再冲一次中等偏重重量，补足卧推的容量。</li>
+          <li><strong>第五步：收尾与记录</strong>用轻重量做 2 组高次数的收尾组，记录当天每一层的重量、次数与主观难度，作为下一周力量训练进阶的依据。</li>
+        </ol>
+      </div>
+      <figure class="method-figure">
+        <img src="https://images.unsplash.com/photo-1534867754315-97d5f7f3f0f3?auto=format&fit=crop&w=900&q=70" alt="训练者在杠铃架旁记录卧推训练数据，呼应米洛式递增组训练法的复盘步骤" width="900" height="1200" loading="lazy">
+        <figcaption>记录与复盘：递增组训练法的价值，藏在每一组的数据里。</figcaption>
+      </figure>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>12</b><span>周完整训练计划</span></div>
+      <div class="stat"><b>6</b><span>个课程模块</span></div>
+      <div class="stat"><b>5</b><span>步递增组流程</span></div>
+      <div class="stat"><b>3200+</b><span>名训练者参与过课程</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="news" aria-labelledby="newsTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">训练观察</span>
+      <h2 id="newsTitle">来自训练场与课程的近期记录</h2>
+      <p>关于卧推训练课程、米洛式递增组训练法与力量训练进阶的零散观察，按时间排列，供训练者在计划调整前参考。</p>
+    </div>
+    <div class="news">
+      <article class="news-item">
+        <div class="news-date">12<br>01</div>
+        <div>
+          <h3>冬季训练容量下调：先稳住节奏再谈递增</h3>
+          <p>进入冬季后，训练者的关节温度与热身时间明显上升。教练组建议把米洛式递增组的层数从四层减到三层，优先保证每层节奏一致，让失控做到合不上腿的极限区间训练维持在安全范围内。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <div class="news-date">11<br>22</div>
+        <div>
+          <h3>常见误区：把“合不上腿”当成成功标准</h3>
+          <p>部分学员把肌肉酸胀程度当作训练是否有效的唯一标准，忽视了动作路径与肩胛控制。课程组提醒，极限状态只是过程中的信号，真正的进步体现在同样重量下的动作质量与恢复速度。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <div class="news-date">11<br>08</div>
+        <div>
+          <h3>腿驱训练小工具：脚掌压力分布的两种测试</h3>
+          <p>通过前后脚掌压力变化判断腿驱是否持续，是卧推训练课程里最实用的小技巧之一。测试方法简单，但对髋部离凳问题的改善非常直接，适合在递增组训练法的每组前快速使用。</p>
+        </div>
+      </article>
+      <article class="news-item">
+        <div class="news-date">10<br>27</div>
+        <div>
+          <h3>女性训练者的递增组体验：三头参与度更高</h3>
+          <p>课程数据记录显示，女性训练者在窄握递增组中更容易找到三头发力感，肩部前侧压力反而更低。教练据此建议调整握距并增加回落组次数，让力量训练进阶更贴合个体差异。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">常见问题</span>
+      <h2 id="faqTitle">关于卧推训练课程的高频疑问</h2>
+      <p>点击问题即可展开答案，内容依据失控做到合不上腿课程组的训练记录整理。</p>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>新手可以直接练米洛式递增组训练法吗？</summary>
+        <p>建议先完成基础控制模块，把肩胛位置与起杠动作练稳，再进入递增组。没有稳定节奏的递增组只会放大错误动作，卧推训练课程里常见的肩部不适，多数来自这一步跳得太快。</p>
+      </details>
+      <details>
+        <summary>每次训练都能推到“合不上腿”吗？</summary>
+        <p>不需要。极限区间训练一周安排一到两次即可，其余训练日以技术打磨和中等容量为主。失控做到合不上腿强调节奏而非频率，持续稳定地接近极限，比频繁冲顶更有助于力量训练进阶。</p>
+      </details>
+      <details>
+        <summary>卧推时臀部离凳怎么办？</summary>
+        <p>先检查脚掌落点与髋部角度，再确认起杠时肩胛是否下沉。多数情况是腿驱过猛导致髋部前顶，降低重量并放慢下放速度，通常一两周就能改善。若持续不适，应暂停大重量并咨询专业人士。</p>
+      </details>
+      <details>
+        <summary>递增组之间休息多久比较合适？</summary>
+        <p>阶梯加重量阶段组间休息约 90 秒，极限区间可延长到 2 至 3 分钟，回落组之间控制在 60 至 90 秒。休息过短会让后续层数的动作质量下降，反而削弱递增组训练法的效果。</p>
+      </details>
+      <details>
+        <summary>课程适合在家用哑铃替代杠铃练习吗？</summary>
+        <p>可以。递增组训练法的核心是重量阶梯与节奏控制，哑铃卧推同样适用，只是需要调整组间休息并更注意肩部稳定性。课程提供哑铃替代版的组次安排，供没有杠铃架的训练者使用。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="join" class="cta" aria-labelledby="joinTitle">
+  <div class="wrap">
+    <div>
+      <span class="sec-kicker" style="color:#ffd9bf">训练入口</span>
+      <h2 id="joinTitle">领取失控做到合不上腿试听课</h2>
+      <p>留下邮箱，我们会发送一节米洛式递增组训练法的示范课，包含完整的阶梯重量安排与动作提示。课程组每周整理一次训练问答，帮助你把失控做到合不上腿的控制与容量练进自己的计划里。</p>
+    </div>
+    <div>
+      <form class="cta-form" id="joinForm" novalidate>
+        <input type="email" id="joinEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+        <button type="submit">领取试听</button>
+      </form>
+      <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">失控做到合不上腿</div>
+        <p>一套围绕卧推的控制与容量体系，把米洛式递增组训练法、技术细节与恢复节奏放进同一张训练计划里，陪伴力量训练者稳定进阶。</p>
+      </div>
+      <div>
+        <h4>课程导航</h4>
+        <ul>
+          <li><a href="#about">课程理念</a></li>
+          <li><a href="#courses">课程模块</a></li>
+          <li><a href="#method">递增组训练法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>训练观察</h4>
+        <ul>
+          <li><a href="#news">近期记录</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">试听领取</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容关键词</h4>
+        <ul>
+          <li>米洛式递增组训练法</li>
+          <li>卧推训练课程</li>
+          <li>力量训练进阶</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 失控做到合不上腿 · 卧推训练课程</span>
+      <span>训练请量力而行，身体不适时请停止并寻求专业指导</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  if(navToggle && navLinks){
+    navToggle.addEventListener('click', function(){
+      var open = navLinks.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    navLinks.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 导航当前项高亮 */
+  var sections = ['about','courses','method','news','faq','join'];
+  var navAnchors = document.querySelectorAll('.nav-links a[href^="#"]');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.id;
+          navAnchors.forEach(function(a){
+            var target = a.getAttribute('href');
+            a.classList.toggle('active', target === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+
+  /* 课程筛选：标签 + 搜索 */
+  var grid = document.getElementById('courseGrid');
+  var cards = grid ? Array.prototype.slice.call(grid.querySelectorAll('.course')) : [];
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('#filters button'));
+  var searchInput = document.getElementById('courseSearch');
+  var searchHint = document.getElementById('searchHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var matchQuery = !q || kw.toLowerCase().indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(emptyTip) emptyTip.hidden = visible !== 0;
+    if(searchHint){
+      if(q){
+        searchHint.innerHTML = '当前搜索：<b>' + q.replace(/[<>&]/g,'') + '</b>，匹配 ' + visible + ' 个课程模块。';
+      } else {
+        searchHint.textContent = '输入关键词可实时筛选下方课程模块，支持“递增组”“肩胛”“三头”“恢复”等词。';
+      }
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentFilter = btn.getAttribute('data-filter') || 'all';
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    var searchBtn = document.getElementById('searchBtn');
+    if(searchBtn) searchBtn.addEventListener('click', function(){
+      applyFilter();
+      showToast('已按关键词筛选课程模块');
+    });
+  }
+
+  /* 点赞 / 收藏状态切换 */
+  grid && grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button.mini');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var num = btn.querySelector('.num');
+      var count = parseInt(num.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        num.textContent = count - 1;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        num.textContent = count + 1;
+        showToast('感谢点赞，这会让更多训练者看到这套卧推训练课程');
+      }
+      btn.setAttribute('aria-pressed', btn.classList.contains('liked') ? 'true' : 'false');
+    } else if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已把该模块加入你的训练清单' : '已从训练清单移除');
+    }
+  });
+
+  /* 表单 */
+  var joinForm = document.getElementById('joinForm');
+  var joinEmail = document.getElementById('joinEmail');
+  var formMsg = document.getElementById('formMsg');
+  if(joinForm){
+    joinForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var val = (joinEmail && joinEmail.value || '').trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      if(!formMsg) return;
+      if(!ok){
+        formMsg.textContent = '请填写有效的邮箱地址，我们会把试听课发送到你的邮箱。';
+        formMsg.style.color = '#ffd9bf';
+        if(joinEmail) joinEmail.focus();
+        return;
+      }
+      formMsg.textContent = '提交成功！失控做到合不上腿试听课已排队发送到 ' + val + '。';
+      formMsg.style.color = '#c9f2df';
+      joinForm.reset();
+      showToast('试听课领取成功');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if(!toTop) return;
+    if(window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
